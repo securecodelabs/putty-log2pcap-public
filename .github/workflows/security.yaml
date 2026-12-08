@@ -34,7 +34,7 @@ jobs:
       - name: Audit locked Rust dependencies against current advisories
         run: |
           python scripts/ci_security.py --install-tool cargo-audit
-          .tools/ci-bin/cargo-audit audit --json > ci-reports/cargo-audit.json
+          .tools/ci-bin/cargo-audit audit --deny warnings --json > ci-reports/cargo-audit.json
       - name: Retain redacted audit evidence
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

@@ -58,7 +58,7 @@ Existing output, partial or metadata paths (including directories/symlinks) are 
 
 ## Validation and limits
 
-The parser checks strict marker fields, nonzero unicast BSSID, channel 1Ã¢â‚¬â€œ14, epoch range, capture identity, contiguous chunk sequence, 1Ã¢â‚¬â€œ256 byte chunk sizes, hex data, CRC32, END counts and allowed termination reasons. It verifies the board's little-endian PCAP 2.4 / Radiotap profile (link type 127, snap length 2319), record bounds, microsecond fractions, and the 15-byte Radiotap layout. Framing checks do **not** prove EAPOL completeness or Hashcat suitability.
+The parser checks strict marker fields, nonzero unicast BSSID, channel 1–14, epoch range, capture identity, contiguous chunk sequence, 1–256 byte chunk sizes, hex data, CRC32, END counts and allowed termination reasons. It verifies the board's little-endian PCAP 2.4 / Radiotap profile (link type 127, snap length 2319), record bounds, microsecond fractions, and the 15-byte Radiotap layout. Framing checks do **not** prove EAPOL completeness or Hashcat suitability.
 
 Input is streamed with a maximum line length of 2047 bytes including line endings. Captures are bounded to 1 MiB plus the 24-byte PCAP header. The selected capture is buffered within that bound for framing validation/hash calculation; the entire log is never loaded into memory. CRLF/LF and an unterminated final line are supported. PuTTY preambles, command echoes, prompts and ordinary status lines are ignored; interleaved or damaged PCAP markers inside the selected stream fail validation.
 
