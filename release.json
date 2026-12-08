@@ -1,0 +1,12 @@
+{
+  "project": "putty-log2pcap",
+  "files": {
+    "share/putty-log2pcap/README.md": "README.md",
+    "share/putty-log2pcap/Cargo.lock": "Cargo.lock",
+    "share/putty-log2pcap/LICENSE": "LICENSE",
+    "share/putty-log2pcap/NOTICE": "NOTICE",
+    "share/putty-log2pcap/THIRD_PARTY_NOTICES.md": "THIRD_PARTY_NOTICES.md",
+    "share/putty-log2pcap/third_party/rust/CRATE_LICENSES.txt": "third_party/rust/CRATE_LICENSES.txt",
+    "share/putty-log2pcap/third_party/rust/COPYRIGHT.html": "third_party/rust/COPYRIGHT.html"
+  }
+}
