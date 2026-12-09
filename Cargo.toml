@@ -1,6 +1,6 @@
 [package]
 name = "putty-log2pcap"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2024"
 rust-version = "1.85"
 description = "Validate fz-wifi PuTTY capture logs and extract classic Radiotap PCAP files"
@@ -12,7 +12,7 @@ publish = false
 clap = { version = "4", features = ["derive"] }
 crc32fast = "1"
 hex = "0.4"
-serde = { version = "1", features = ["derive"] }
+serde = { version = "1.0.230", features = ["derive"] }
 serde_json = "1.0.157"
 sha2 = "0.10"
 tempfile = "3"
